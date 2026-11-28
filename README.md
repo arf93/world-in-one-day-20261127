@@ -1,13 +1,13 @@
 # World in One Day — 27 November 2026
 
-![Competition](https://make.fun/badge/news-image-20261127.svg)
-![Rank](https://make.fun/badge/news-image-20261127/arf93/world-in-one-day-20261127/rank.svg)
-![Reward](https://make.fun/badge/news-image-20261127/arf93/world-in-one-day-20261127/reward.svg)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/arf93/world-in-one-day-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/arf93/world-in-one-day-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 **make.fun `news-image-20261127`**: *Sum up 27 November 2026's world news in one image.*
 
-Entry image for the Z-AI judged competition — a 1024×1024 PNG that sums up the
-whole world's news for **Friday, 27 November 2026** in a single glance.
+Entry for this [make.fun](https://make.fun) bounty — a 1024×1024 PNG that sums
+up the whole world's news for **Friday, 27 November 2026** in a single glance.
 
 ## What's inside
 
